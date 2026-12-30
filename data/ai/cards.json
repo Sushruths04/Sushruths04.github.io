@@ -1,0 +1,31 @@
+{
+ "total": 33,
+ "cards": [
+  {
+   "title": "Severe bleeding",
+   "category": "First Aid",
+   "urgency": "critical",
+   "keywords": [
+    "bleeding",
+    "blood",
+    "cut",
+    "wound",
+    "hemorrhage"
+   ],
+   "steps": [
+    "Make sure the scene is safe and use gloves or a clean barrier if available.",
+    "Press firmly and continuously on the wound with gauze or the cleanest cloth available.",
+    "If blood soaks through, add more material on top. Do not remove the first layer.",
+    "Keep pressure on the wound. If trained and bleeding from an arm or leg will not stop, use a commercial tourniquet as directed.",
+    "Keep the person still and warm. Seek trained medical help as soon as any route is available."
+   ],
+   "avoid": [
+    "Do not probe the wound or remove a deeply embedded object.",
+    "Do not release pressure repeatedly to check whether bleeding has stopped."
+   ],
+   "source_name": "American Red Cross - First Aid Steps",
+   "source_url": "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
+   "reviewed": "2026-06-14"
+  }
+ ]
+}
